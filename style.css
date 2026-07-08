@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0%;
+}
+.maincontainer{
+    background-color: blueviolet; 
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.innercontainer{
+     background-color: #F8f9fA; 
+    
+    height: 150px;
+    width:200px ;
+border-radius: 15px;
+    text-align: center;
+    box-shadow: 4px 6px 5px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: 4px 6px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 4px 6px 5px 0px rgba(0,0,0,0.75);
+
+}
+
+.btn{
+    margin-top: 60px;
+   padding: 10px 25px;
+   cursor: pointer;
+   background:blueviolet;
+   color: white;
+   border-radius: 15px;
+ 
+}
